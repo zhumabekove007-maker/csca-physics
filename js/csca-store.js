@@ -11,7 +11,7 @@
 
    ★ SETUP: paste your Google Apps Script web-app URL here (it ends in /exec). See SETUP.md.
    ===================================================================== */
-var SHEETS_URL = '';   // paste your Apps Script web-app URL here (see SETUP.md)
+var SHEETS_URL = 'https://script.google.com/macros/s/AKfycbzSlYaZ5jh5-VfNHGXiAhAA_WnfOhc4IUgOrZcGrX_Uuoad5f4TzZIGCXHfD2Pc3xJ_sw/exec';   // paste your Apps Script web-app URL here (see SETUP.md)
 /* ===================================================================== */
 
 (function () {
